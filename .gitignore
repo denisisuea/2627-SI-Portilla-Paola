@@ -1,0 +1,13 @@
+# Graphify: caché local y sidecars temporales
+# (graph.json, GRAPH_REPORT.md, graph.html y wiki/ permanecen versionados)
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/manifest.json
+
+# Archivos de sistema y temporales
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+~$*
+*.tmp
